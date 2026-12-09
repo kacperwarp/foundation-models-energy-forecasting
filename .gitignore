@@ -1,0 +1,23 @@
+# Whitelist: ignore everything, publish only what is listed below
+/*
+!/.gitignore
+!/README.md
+!/README.pl.md
+!/requirements.txt
+!/requirements-models.txt
+!/src/
+!/docs/
+!/notebooks/
+/notebooks/test/
+
+# data/: only the ENTSO-E file (needs an API token to download) and the description
+!/data/
+/data/*
+!/data/SOURCES.md
+!/data/dk_farms_generation_entsoe.csv
+
+# Never publish (also inside the folders above)
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
